@@ -1,0 +1,1 @@
+Ce wiki permet d'aborder des sujets _meta_, souvent initialement publiés sur oqp.io, mais qui au final y prennent trop de place. Donc si vous cherchez des pages bavardes sur les coulisses, vous êtes au bon endroit.
