@@ -1,1 +1,1 @@
-Welcome to the oqpio wiki!
+Ce wiki permet d'aborder des sujets meta, souvent initialement publiés sur oqp.io, mais qui au final y prennent trop de place. Donc si vous cherchez des pages bavardes sur les coulisses, vous êtes au bon endroit.
